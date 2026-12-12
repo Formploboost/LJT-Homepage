@@ -9,7 +9,7 @@ redirect_from:
 
 # Junteng Liu
 
-I am a first-year PhD candidate at the HKUST NLP Group, advised by Professor Junxian He. I graduated from Shanghai Jiao Tong University (SJTU) in June 2024 with a B.Eng. (2020–2024).
+I am a first-year PhD candidate at the HKUST NLP Group, led by Professor Junxian He, who previously advised me during my undergraduate studies at Shanghai Jiao Tong University. I graduated from Shanghai Jiao Tong University (SJTU) in June 2024 with a B.Eng. (2020–2024).
 
 My research focuses on natural language processing and machine learning. My research interests include LLM reasoning and reinforcement learning, hallucination in vision-language models (VLM), and LLM truthfulness and interpretability.
 
@@ -17,6 +17,7 @@ My research focuses on natural language processing and machine learning. My rese
 
 - **Ph.D. in Computer Science**, Hong Kong University of Science and Technology (HKUST), 2024–Present
   - First-year PhD candidate at HKUST NLP Group
+  - HKUST NLP Group is led by Professor Junxian He and focuses on natural language processing research
   - PhD supervisor: Professor Junxian He
 - **B.Eng.**, Shanghai Jiao Tong University (SJTU), 2020–2024
   - Graduated in June 2024
@@ -24,9 +25,12 @@ My research focuses on natural language processing and machine learning. My rese
 ## Research Experience
 
 - **Research Intern, MINIMAX** — February 2025–Present
+  - MINIMAX is an AI/technology company.
 - **Research Intern, Tencent WXG** — June 2024–September 2024
+  - Tencent WXG is a division of Tencent.
   - Advisor: Zifei Shan
 - **Research Intern, Shanghai AI Lab** — June 2023–December 2023
+  - Shanghai AI Lab is an AI research laboratory.
   - Advisor: Prof. Yu Cheng
 
 ## Skills and Research Interests
