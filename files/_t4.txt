@@ -1,3 +1,0 @@
-description: "Junteng Liu's academic portfolio"
-title_separator: "-"
-bio: "First-year PhD candidate at HKUST NLP Group"
